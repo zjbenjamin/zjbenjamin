@@ -13,13 +13,13 @@
 
 ## 📊 GitHub 数据
 
-<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api?username=zjbenjamin&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" /></a>
-<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zjbenjamin&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zjbenjamin&theme=github_dark" alt="GitHub Stats" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zjbenjamin&theme=github_dark" alt="Top Languages" /></a>
 <a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true" alt="GitHub Streak" /></a>
 
 ## 📈 动态
 
-<a href="https://github.com/zjbenjamin"><img src="https://github-readme-activity-graph.vercel.app/graph?username=zjbenjamin&theme=github-dark&hide_border=true" alt="Activity Graph" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zjbenjamin&theme=github_dark&utcOffset=8" alt="Productive Time" /></a>
 
 ## 🐍 贡献小蛇
 
@@ -31,11 +31,9 @@
 
 ## 🚀 在做的项目
 
-<a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zjbenjamin&repo=ttml-xiu-gai&theme=github_dark&hide_border=true" alt="TTML 修改" /></a>
-<a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zjbenjamin&repo=rorkingdom-guide&theme=github_dark&hide_border=true" alt="洛手助手" /></a>
-<a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zjbenjamin&repo=Harmonia-Studio-X&theme=github_dark&hide_border=true" alt="Harmonia Studio" /></a>
-
-- **TTML 修改**：在线处理 TTML 同步歌词 —— [直接打开](https://zjbenjamin.github.io/ttml-xiu-gai/) · [EdgeOne](https://developed-fuchsia-a8puvuns.edgeone.dev/)
+- **[TTML 修改](https://github.com/zjbenjamin/ttml-xiu-gai)** [![Stars](https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social)](https://github.com/zjbenjamin/ttml-xiu-gai) —— 在线处理 TTML 同步歌词：[直接打开](https://zjbenjamin.github.io/ttml-xiu-gai/) · [EdgeOne](https://developed-fuchsia-a8puvuns.edgeone.dev/)
+- **[洛手助手](https://github.com/zjbenjamin/rorkingdom-guide)** [![Stars](https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social)](https://github.com/zjbenjamin/rorkingdom-guide) —— 洛手助手 ZJBENJAMIN 微信小程序
+- **[Harmonia Studio](https://github.com/zjbenjamin/Harmonia-Studio-X)** [![Stars](https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social)](https://github.com/zjbenjamin/Harmonia-Studio-X) —— Harmonia Studio
 
 ## 🌐 找到我
 
