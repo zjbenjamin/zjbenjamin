@@ -1,6 +1,12 @@
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" /></a>
 
-<p align="center">[中文](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md) · [日本語](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md) · [한국어](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md) · [Русский](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md) · [English](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md)</p>
+<p align="center">
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-DE2910?style=for-the-badge" alt="中文" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-BC002D?style=for-the-badge" alt="日本語" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-003478?style=for-the-badge" alt="한국어" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge" alt="Русский" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-1F6FEB?style=for-the-badge" alt="English" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20ROCK%EC%9E%85%EB%8B%88%EB%8B%A4;%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%8A%94%20%EB%8F%84%EA%B5%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%9E%88%EC%96%B4%EC%9A%94;TTML%20%EC%88%98%EC%A0%95%20%C2%B7%20%EC%83%A4%EC%98%A4%EC%A0%80%EC%9A%B0%20%EB%9D%BC%EB%94%94%EC%98%A4" alt="타이핑 애니메이션" /></a>

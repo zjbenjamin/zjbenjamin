@@ -1,6 +1,12 @@
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" /></a>
 
-<p align="center">[中文](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md) · [日本語](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md) · [한국어](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md) · [Русский](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md) · [English](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md)</p>
+<p align="center">
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-DE2910?style=for-the-badge" alt="中文" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-BC002D?style=for-the-badge" alt="日本語" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-003478?style=for-the-badge" alt="한국어" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge" alt="Русский" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-1F6FEB?style=for-the-badge" alt="English" /></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81ROCK%E3%81%A7%E3%81%99;%E6%A5%BD%E3%81%97%E3%81%84%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99;TTML%E4%BF%AE%E6%AD%A3%20%C2%B7%20%E5%B0%8F%E5%91%A8%E3%83%A9%E3%82%B8%E3%82%AA" alt="タイピングアニメーション" /></a>
