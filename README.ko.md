@@ -1,7 +1,7 @@
 
 <h2 align="center">💚 후원</h2>
 
-<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
 <p align="center">WizardingWorld</p>
 
@@ -76,7 +76,7 @@
 
 <h2 align="center">💚 후원</h2>
 
-<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
 <p align="center">WizardingWorld</p>
 
