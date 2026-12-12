@@ -1,53 +1,64 @@
-<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
 
 <p align="center">
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-DE2910?style=for-the-badge" alt="中文" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-BC002D?style=for-the-badge" alt="日本語" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-003478?style=for-the-badge" alt="한국어" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge" alt="Русский" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-1F6FEB?style=for-the-badge" alt="English" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-DE2910?style=for-the-badge" alt="中文" height="32" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-BC002D?style=for-the-badge" alt="日本語" height="32" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-003478?style=for-the-badge" alt="한국어" height="32" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge" alt="Русский" height="32" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-1F6FEB?style=for-the-badge" alt="English" height="32" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D1%8F%20ROCK;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B;TTML%20%C2%B7%20%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%20%D0%A1%D1%8F%D0%BE%D1%87%D0%B6%D0%BE%D1%83" alt="Анимация печати" /></a>
+  <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D1%8F%20ROCK;%D0%94%D0%B5%D0%BB%D0%B0%D1%8E%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BD%D1%8B%D0%B5%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B;TTML%20%C2%B7%20%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE%20%D0%A1%D1%8F%D0%BE%D1%87%D0%B6%D0%BE%D1%83" alt="Анимация печати" /></a>
 </p>
 
-## 👋 Привет, я ROCK (Сяочжоу)
+<h2 align="center">👋 Привет, я ROCK (Сяочжоу)</h2>
 
-- 🔧 Делаю интересные инструменты: обработка синхронизированных текстов TTML, подключение бесплатных моделей, встраивание текстов в песни
-- 🎙️ Подкаст «Радио Сяочжоу» на NetEase Cloud Music
-- 🏀 Модератор супертемы «ЧжэBA»
-- 📍 Чжэцзян
+<p align="center">
+🔧 Делаю интересные инструменты: обработка синхронизированных текстов TTML, подключение бесплатных моделей, встраивание текстов в песни<br />
+🎙️ Подкаст «Радио Сяочжоу» на NetEase Cloud Music<br />
+🏀 Модератор супертемы «ЧжэBA»<br />
+📍 Чжэцзян
+</p>
+<h2 align="center">📊 Данные GitHub</h2>
 
-## 📊 Данные GitHub
-
-<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api?username=zjbenjamin&show_icons=true&locale=ru&theme=github_dark" alt="Карточка данных GitHub" /></a>
-<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=ru&theme=github_dark&layout=compact" alt="Основные языки" /></a>
-<a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=ru" alt="Серия вкладов" /></a>
+<p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api?username=zjbenjamin&show_icons=true&locale=ru&theme=github_dark" alt="Карточка данных GitHub" width="760" /></a></p>
+<p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=ru&theme=github_dark&layout=compact" alt="Основные языки" width="760" /></a></p>
+<p align="center"><a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=ru" alt="Серия вкладов" width="760" /></a></p>
 
 
-## 🐍 Змейка вкладов
+<h2 align="center">🐍 Змейка вкладов</h2>
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake.svg" />
-  <img alt="Анимация змейки вкладов" src="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake.svg" />
+  <img alt="Анимация змейки вкладов" src="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake.svg" width="760" />
 </picture>
+</p>
 
-## 🚀 Текущие проекты
+<h2 align="center">🚀 Текущие проекты</h2>
 
-- **[TTML 修改](https://github.com/zjbenjamin/ttml-xiu-gai)** [![Звёзды](https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B)](https://github.com/zjbenjamin/ttml-xiu-gai) —— Онлайн-обработка синхронизированных текстов TTML：[Открыть](https://zjbenjamin.github.io/ttml-xiu-gai/) · [EdgeOne](https://developed-fuchsia-a8puvuns.edgeone.dev/)
-- **[洛手助手](https://github.com/zjbenjamin/rorkingdom-guide)** [![Звёзды](https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B)](https://github.com/zjbenjamin/rorkingdom-guide) —— Мини-программа WeChat «Лошоу» ZJBENJAMIN
-- **[Harmonia Studio](https://github.com/zjbenjamin/Harmonia-Studio-X)** [![Звёзды](https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B)](https://github.com/zjbenjamin/Harmonia-Studio-X) —— Инструмент для создания музыки
+<table align="center" width="100%">
+<tr>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai">TTML 修改</a></strong><br /><br />Онлайн-обработка синхронизированных текстов TTML：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">Открыть</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a><br /><br /><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide">洛手助手</a></strong><br /><br />Мини-программа WeChat «Лошоу» ZJBENJAMIN<br /><br /><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X">Harmonia Studio</a></strong><br /><br />Инструмент для создания музыки<br /><br /><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+</tr>
+</table>
 
-## 🌐 Ссылки
+<h2 align="center">🌐 Ссылки</h2>
 
-[![Weibo](https://img.shields.io/badge/Weibo-E6162D?logo=sinaweibo&logoColor=white)](https://weibo.com/u/3649199135)
-[![NetEase Cloud Music](https://img.shields.io/badge/NetEase%20Cloud%20Music-C20C0C?logo=neteasecloudmusic&logoColor=white)](https://163cn.tv/bmP5ABNm)
-[![Douyin](https://img.shields.io/badge/Douyin-000000?logo=tiktok&logoColor=white)](https://v.douyin.com/sky3pD3m8B4/)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/TheRock_Dev)
-[![Почта](https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-rockdev2003@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:rockdev2003@gmail.com)
+<p align="center">
+  <a href="https://weibo.com/u/3649199135"><img src="https://img.shields.io/badge/Weibo-E6162D?style=for-the-badge&logo=sinaweibo&logoColor=white" alt="Weibo" height="32" /></a>
+  <a href="https://163cn.tv/bmP5ABNm"><img src="https://img.shields.io/badge/NetEase%20Cloud%20Music-C20C0C?style=for-the-badge&logo=neteasecloudmusic&logoColor=white" alt="NetEase Cloud Music" height="32" /></a>
+  <a href="https://v.douyin.com/sky3pD3m8B4/"><img src="https://img.shields.io/badge/Douyin-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="Douyin" height="32" /></a>
+  <a href="https://x.com/TheRock_Dev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="32" /></a>
+  <a href="mailto:rockdev2003@gmail.com"><img src="https://img.shields.io/badge/%D0%9F%D0%BE%D1%87%D1%82%D0%B0-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Почта" height="32" /></a>
+</p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=58A6FF&style=flat-square" alt="Просмотры профиля" /></p>
+<p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
-<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="Волна в подвале" /></a>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=58A6FF&style=flat-square" alt="Просмотры профиля" height="28" /></p>
+
+<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="Волна в подвале" width="100%" /></a>
