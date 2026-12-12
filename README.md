@@ -1,12 +1,3 @@
-
-<h2 align="center">💚 捐赠</h2>
-
-<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
-
-<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="220" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="220" /></p>
-
-<p align="center">WizardingWorld</p>
-
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
 
 <p align="center">
@@ -74,13 +65,11 @@
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="访问量" height="28" /></p>
-
-
 <h2 align="center">💚 捐赠</h2>
 
-<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
-<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="220" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="220" /></p>
+<p align="center"><img src="https://img.shields.io/badge/ETH-Arbitrum%20One-627EEA?style=flat-square&logo=ethereum&logoColor=white" alt="ETH · Arbitrum One" /><br/><code>0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A</code></p>
 
 <p align="center">WizardingWorld</p>
 
