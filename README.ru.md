@@ -1,3 +1,10 @@
+
+<h2 align="center">💚 Поддержать</h2>
+
+<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+
+<p align="center">WizardingWorld</p>
+
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
 
 <p align="center">
@@ -65,5 +72,12 @@
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B%20%20%20%20&color=58A6FF&style=flat-square" alt="Просмотры" height="28" /></p>
+
+
+<h2 align="center">💚 Поддержать</h2>
+
+<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+
+<p align="center">WizardingWorld</p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="Волна в подвале" width="100%" /></a>

@@ -1,3 +1,10 @@
+
+<h2 align="center">💚 후원</h2>
+
+<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+
+<p align="center">WizardingWorld</p>
+
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
 
 <p align="center">
@@ -65,5 +72,12 @@
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%EC%A1%B0%ED%9A%8C%EC%88%98%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="조회수" height="28" /></p>
+
+
+<h2 align="center">💚 후원</h2>
+
+<p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+
+<p align="center">WizardingWorld</p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="푸터 웨이브" width="100%" /></a>
