@@ -1,0 +1,47 @@
+<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" /></a>
+
+<p align="center">[中文](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md) · [日本語](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md) · [한국어](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md) · [Русский](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md) · [English](https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md)</p>
+
+<p align="center">
+  <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=600&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20ROCK%EC%9E%85%EB%8B%88%EB%8B%A4;%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%8A%94%20%EB%8F%84%EA%B5%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%9E%88%EC%96%B4%EC%9A%94;TTML%20%EC%88%98%EC%A0%95%20%C2%B7%20%EC%83%A4%EC%98%A4%EC%A0%80%EC%9A%B0%20%EB%9D%BC%EB%94%94%EC%98%A4" alt="타이핑 애니메이션" /></a>
+</p>
+
+## 👋 안녕하세요, ROCK(샤오저우)입니다
+
+- 🔧 재미있는 도구 제작: TTML 동기화 가사 처리, 무료 모델 연결, 가사를 곡에 직접 삽입
+- 🎙️ 왕이윈 음악 팟캐스트 「샤오저우 라디오」
+- 🏀 저장 BA 슈퍼토픽 운영자
+- 📍 저장
+
+## 📊 GitHub 데이터
+
+<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api?username=zjbenjamin&show_icons=true&locale=kr&theme=github_dark" alt="GitHub 데이터 카드" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=kr&theme=github_dark&layout=compact" alt="자주 쓰는 언어" /></a>
+<a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=ko" alt="연속 기여" /></a>
+
+
+## 🐍 기여 스네이크
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake.svg" />
+  <img alt="기여 스네이크 애니메이션" src="https://raw.githubusercontent.com/zjbenjamin/zjbenjamin/output/github-contribution-grid-snake.svg" />
+</picture>
+
+## 🚀 진행 중인 프로젝트
+
+- **[TTML 修改](https://github.com/zjbenjamin/ttml-xiu-gai)** [![스타](https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%EC%8A%A4%ED%83%80)](https://github.com/zjbenjamin/ttml-xiu-gai) —— TTML 동기화 가사를 온라인으로 처리：[바로 열기](https://zjbenjamin.github.io/ttml-xiu-gai/) · [EdgeOne](https://developed-fuchsia-a8puvuns.edgeone.dev/)
+- **[洛手助手](https://github.com/zjbenjamin/rorkingdom-guide)** [![스타](https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%EC%8A%A4%ED%83%80)](https://github.com/zjbenjamin/rorkingdom-guide) —— 뤄서우 도우미 ZJBENJAMIN 위챗 미니프로그램
+- **[Harmonia Studio](https://github.com/zjbenjamin/Harmonia-Studio-X)** [![스타](https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%EC%8A%A4%ED%83%80)](https://github.com/zjbenjamin/Harmonia-Studio-X) —— 음악 제작 도구
+
+## 🌐 링크
+
+[![웨이보](https://img.shields.io/badge/%EC%9B%A8%EC%9D%B4%EB%B3%B4-E6162D?logo=sinaweibo&logoColor=white)](https://weibo.com/u/3649199135)
+[![왕이윈 음악](https://img.shields.io/badge/%EC%99%95%EC%9D%B4%EC%9C%88%20%EC%9D%8C%EC%95%85-C20C0C?logo=neteasecloudmusic&logoColor=white)](https://163cn.tv/bmP5ABNm)
+[![더우인](https://img.shields.io/badge/%EB%8D%94%EC%9A%B0%EC%9D%B8-000000?logo=tiktok&logoColor=white)](https://v.douyin.com/sky3pD3m8B4/)
+[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/TheRock_Dev)
+[![이메일](https://img.shields.io/badge/%EC%9D%B4%EB%A9%94%EC%9D%BC-rockdev2003@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:rockdev2003@gmail.com)
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%ED%94%84%EB%A1%9C%ED%95%84%20%EC%A1%B0%ED%9A%8C%EC%88%98&color=58A6FF&style=flat-square" alt="프로필 조회수" /></p>
+
+<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="푸터 웨이브" /></a>
