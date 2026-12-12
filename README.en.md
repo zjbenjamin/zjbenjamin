@@ -3,6 +3,8 @@
 
 <p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
 
+<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="220" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="220" /></p>
+
 <p align="center">WizardingWorld</p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
@@ -77,6 +79,8 @@
 <h2 align="center">💚 Donate</h2>
 
 <p align="center"><img src="assets/donate-wechat.svg" alt="微信捐赠" /></p>
+
+<p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="220" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="220" /></p>
 
 <p align="center">WizardingWorld</p>
 
