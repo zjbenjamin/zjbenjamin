@@ -41,9 +41,14 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai">TTML 修改</a></strong><br /><br />Онлайн-обработка синхронизированных текстов TTML：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">Открыть</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a><br /><br /><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide">洛手助手</a></strong><br /><br />Мини-программа WeChat «Лошоу» ZJBENJAMIN<br /><br /><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X">Harmonia Studio</a></strong><br /><br />Инструмент для создания музыки<br /><br /><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><nobr>TTML 修改</nobr></a></strong><br /><br />Онлайн-обработка синхронизированных текстов TTML：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">Открыть</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide"><nobr>洛手助手</nobr></a></strong><br /><br />Мини-программа WeChat «Лошоу» ZJBENJAMIN</td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><nobr>Harmonia Studio</nobr></a></strong><br /><br />Инструмент для создания музыки</td>
+</tr>
+<tr>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Звёзды" height="24" /></a></td>
 </tr>
 </table>
 
@@ -59,6 +64,6 @@
 
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B%20%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8F&color=58A6FF&style=flat-square" alt="Просмотры профиля" height="28" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%D0%9F%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8B%20%20%20%20&color=58A6FF&style=flat-square" alt="Просмотры" height="28" /></p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="Волна в подвале" width="100%" /></a>

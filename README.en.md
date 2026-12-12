@@ -41,9 +41,14 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai">TTML 修改</a></strong><br /><br />Process TTML synced lyrics online：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">Open it</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a><br /><br /><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=Stars" alt="Stars" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide">洛手助手</a></strong><br /><br />Luoshou Assistant ZJBENJAMIN WeChat mini program<br /><br /><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=Stars" alt="Stars" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X">Harmonia Studio</a></strong><br /><br />Music creation tool<br /><br /><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=Stars" alt="Stars" height="24" /></a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><nobr>TTML 修改</nobr></a></strong><br /><br />Process TTML synced lyrics online：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">Open it</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide"><nobr>洛手助手</nobr></a></strong><br /><br />Luoshou Assistant ZJBENJAMIN WeChat mini program</td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><nobr>Harmonia Studio</nobr></a></strong><br /><br />Music creation tool</td>
+</tr>
+<tr>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=Stars" alt="Stars" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=Stars" alt="Stars" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=Stars" alt="Stars" height="24" /></a></td>
 </tr>
 </table>
 
@@ -59,6 +64,6 @@
 
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views" height="28" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20Views%20%20&color=58A6FF&style=flat-square" alt="Views" height="28" /></p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="footer" width="100%" /></a>

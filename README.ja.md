@@ -41,9 +41,14 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai">TTML 修改</a></strong><br /><br />TTML同期歌詞をオンラインで処理：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">開く</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a><br /><br /><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide">洛手助手</a></strong><br /><br />洛手助手 ZJBENJAMIN WeChatミニプログラム<br /><br /><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X">Harmonia Studio</a></strong><br /><br />音楽制作ツール<br /><br /><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><nobr>TTML 修改</nobr></a></strong><br /><br />TTML同期歌詞をオンラインで処理：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">開く</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a></td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide"><nobr>洛手助手</nobr></a></strong><br /><br />洛手助手 ZJBENJAMIN WeChatミニプログラム</td>
+<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><nobr>Harmonia Studio</nobr></a></strong><br /><br />音楽制作ツール</td>
+</tr>
+<tr>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="https://img.shields.io/github/stars/zjbenjamin/rorkingdom-guide?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
+<td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="https://img.shields.io/github/stars/zjbenjamin/Harmonia-Studio-X?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="スター" height="24" /></a></td>
 </tr>
 </table>
 
@@ -59,6 +64,6 @@
 
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E9%96%B2%E8%A6%A7%E6%95%B0&color=58A6FF&style=flat-square" alt="プロフィール閲覧数" height="28" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%E9%96%B2%E8%A6%A7%E6%95%B0%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="閲覧数" height="28" /></p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="フッターウェーブ" width="100%" /></a>
