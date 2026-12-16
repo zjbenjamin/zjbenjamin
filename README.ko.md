@@ -1,12 +1,13 @@
 
-<a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=ROCK&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="ROCK" width="100%" /></a>
+<p align="center"><a href="https://github.com/zjbenjamin"><img src="assets/banner.svg" alt="ROCK" width="100%" /></a></p>
 
 <p align="center">
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-DE2910?style=for-the-badge" alt="中文" height="32" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-BC002D?style=for-the-badge" alt="日本語" height="32" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-003478?style=for-the-badge" alt="한국어" height="32" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-0039A6?style=for-the-badge" alt="Русский" height="32" /></a>
-  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="https://img.shields.io/badge/English-1F6FEB?style=for-the-badge" alt="English" height="32" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="assets/lang/zh.svg" alt="中文" height="28" width="70" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-TW.md"><img src="assets/lang/zh-tw.svg" alt="繁體中文" height="28" width="93" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="assets/lang/ja.svg" alt="日本語" height="28" width="82" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="assets/lang/ko.svg" alt="한국어" height="28" width="82" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="assets/lang/ru.svg" alt="Русский" height="28" width="100" /></a>
+  <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="assets/lang/en.svg" alt="English" height="28" width="93" /></a>
 </p>
 
 <p align="center">
@@ -21,12 +22,25 @@
 🏀 저장 BA 슈퍼토픽 운영자<br />
 📍 저장
 </p>
+
+<p align="center">
+  <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />
+  <img src="assets/badges/lyrics.svg" alt="歌词处理" height="26" width="87" />
+  <img src="assets/badges/free.svg" alt="免费模型" height="26" width="87" />
+  <img src="assets/badges/podcast.svg" alt="播客" height="26" width="65" />
+  <img src="assets/badges/basket.svg" alt="篮球" height="26" width="65" />
+  <img src="assets/badges/zhejiang.svg" alt="浙江" height="26" width="65" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="760" /></p>
+
 <h2 align="center">📊 GitHub 데이터</h2>
+
+<p align="center"><img src="assets/status-ko.svg" alt="status" height="26" /></p>
 
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api?username=zjbenjamin&show_icons=true&locale=kr&theme=github_dark" alt="GitHub 데이터 카드" width="760" /></a></p>
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=kr&theme=github_dark&layout=compact" alt="자주 쓰는 언어" width="760" /></a></p>
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=ko" alt="연속 기여" width="760" /></a></p>
-
 
 <h2 align="center">🐍 기여 스네이크</h2>
 
@@ -39,6 +53,15 @@
 </p>
 
 <h2 align="center">🚀 진행 중인 프로젝트</h2>
+
+<p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-ko.svg" alt="TTML 修改" width="760" /></a></p>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" align="center"><a href="https://163cn.tv/bmP5ABNm"><img src="assets/cards/radio-ko.svg" alt="小周电台" width="372" /></a></td>
+<td width="50%" align="center"><a href="https://weibo.com/u/3649199135"><img src="assets/cards/zheba-ko.svg" alt="浙BA" width="372" /></a></td>
+</tr>
+</table>
 
 <table align="center" width="100%">
 <tr>
@@ -56,23 +79,22 @@
 <h2 align="center">🌐 링크</h2>
 
 <p align="center">
-  <a href="https://weibo.com/u/3649199135"><img src="https://img.shields.io/badge/%EC%9B%A8%EC%9D%B4%EB%B3%B4-E6162D?style=for-the-badge&logo=sinaweibo&logoColor=white" alt="웨이보" height="32" /></a>
-  <a href="https://163cn.tv/bmP5ABNm"><img src="https://img.shields.io/badge/%EC%99%95%EC%9D%B4%EC%9C%88%20%EC%9D%8C%EC%95%85-C20C0C?style=for-the-badge&logo=neteasecloudmusic&logoColor=white" alt="왕이윈 음악" height="32" /></a>
-  <a href="https://v.douyin.com/sky3pD3m8B4/"><img src="https://img.shields.io/badge/%EB%8D%94%EC%9A%B0%EC%9D%B8-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="더우인" height="32" /></a>
-  <a href="https://x.com/TheRock_Dev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="32" /></a>
-  <a href="mailto:rockdev2003@gmail.com"><img src="https://img.shields.io/badge/%EC%9D%B4%EB%A9%94%EC%9D%BC-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="이메일" height="32" /></a>
+  <a href="https://weibo.com/u/3649199135"><img src="assets/social/weibo.svg" alt="微博" height="28" width="70" /></a>
+  <a href="https://163cn.tv/bmP5ABNm"><img src="assets/social/netease.svg" alt="网易云音乐" height="28" width="105" /></a>
+  <a href="https://v.douyin.com/sky3pD3m8B4/"><img src="assets/social/douyin.svg" alt="抖音" height="28" width="70" /></a>
+  <a href="https://x.com/TheRock_Dev"><img src="assets/social/x.svg" alt="X" height="28" width="53" /></a>
+  <a href="mailto:rockdev2003@gmail.com"><img src="assets/social/email.svg" alt="Email" height="28" width="79" /></a>
 </p>
 
 <p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%EC%A1%B0%ED%9A%8C%EC%88%98%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="조회수" height="28" /></p>
 
-
 <h2 align="center">💚 후원</h2>
 
 <p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
-<p align="center"><a href="https://arbiscan.io/address/0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A"><img src="https://img.shields.io/badge/ETH-Arbitrum%20One-627EEA?style=flat-square&logo=ethereum&logoColor=white" alt="ETH · Arbitrum One" /></a></p>
+<p align="center"><a href="https://arbiscan.io/address/0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A"><img src="assets/eth.svg" alt="ETH · Arbitrum One" height="28" /></a></p>
 
 ```text
 0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="150" viewBox="0 0 760 150" role="img" aria-label="TTML 修改">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#701a75"/></linearGradient></defs>
+<style>
+.w1,.w2,.w3{animation:hl 7s ease-in-out infinite}
+.w2{animation-delay:2.33s}.w3{animation-delay:4.66s}
+@keyframes hl{0%,26%{opacity:1}34%,92%{opacity:.38}100%{opacity:1}}
+.bar{animation:pr 7s linear infinite;transform-origin:36px 126px}
+@keyframes pr{0%{transform:scaleX(0)}88%{transform:scaleX(1);opacity:1}96%,100%{transform:scaleX(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="758" height="148" rx="22" fill="url(#g)"/>
+<text x="36" y="52" font-family="'MiSans','PingFang SC','Microsoft YaHei',sans-serif" font-size="34" font-weight="800" fill="#fff">TTML 修改</text>
+<text x="36" y="86" font-family="'MiSans','PingFang SC','Microsoft YaHei',sans-serif" font-size="19" fill="#c7d2fe">동기 가사 처리 · 발음 / 번역 / 싱크</text>
+<g font-family="'MiSans','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+<text class="w1" x="498" y="48" font-size="14" fill="#a5b4fc">yume naraba</text>
+<text class="w1" x="498" y="80" font-size="24" font-weight="700" fill="#fff">夢ならば</text>
+<text class="w2" x="598" y="48" font-size="14" fill="#a5b4fc">dore hodo</text>
+<text class="w2" x="598" y="80" font-size="24" font-weight="700" fill="#fff">どれほど</text>
+<text class="w3" x="692" y="48" font-size="13" fill="#a5b4fc">yokatta</text>
+<text class="w3" x="692" y="80" font-size="21" font-weight="700" fill="#fff">よかった</text>
+</g>
+<rect x="36" y="122" width="688" height="5" rx="2.5" fill="#ffffff" opacity=".22"/>
+<rect class="bar" x="36" y="122" width="688" height="5" rx="2.5" fill="#38bdf8"/>
+</svg>
