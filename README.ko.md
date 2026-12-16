@@ -14,14 +14,7 @@
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20ROCK%EC%9E%85%EB%8B%88%EB%8B%A4;%EC%9E%AC%EB%AF%B8%EC%9E%88%EB%8A%94%20%EB%8F%84%EA%B5%AC%EB%A5%BC%20%EB%A7%8C%EB%93%A4%EA%B3%A0%20%EC%9E%88%EC%96%B4%EC%9A%94;TTML%20%EC%88%98%EC%A0%95%20%C2%B7%20%EC%83%A4%EC%98%A4%EC%A0%80%EC%9A%B0%20%EB%9D%BC%EB%94%94%EC%98%A4" alt="타이핑 애니메이션" /></a>
 </p>
 
-<h2 align="center">👋 안녕하세요, ROCK(샤오저우)입니다</h2>
-
-<p align="center">
-🔧 재미있는 도구 제작: TTML 동기화 가사 처리, 무료 모델 연결, 가사를 곡에 직접 삽입<br />
-🎙️ 왕이윈 음악 팟캐스트 「샤오저우 라디오」<br />
-🏀 저장 BA 슈퍼토픽 운영자<br />
-📍 저장
-</p>
+<p align="center"><img src="assets/intro/intro-ko.svg" alt="ROCK" width="760" /></p>
 
 <p align="center">
   <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />
@@ -34,7 +27,7 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="760" /></p>
 
-<h2 align="center">📊 GitHub 데이터</h2>
+<p align="center"><img src="assets/heads/head-0-ko.svg" alt="" height="44" /></p>
 
 <p align="center"><img src="assets/status-ko.svg" alt="status" height="26" /></p>
 
@@ -42,7 +35,7 @@
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=kr&theme=github_dark&layout=compact" alt="자주 쓰는 언어" width="760" /></a></p>
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=ko" alt="연속 기여" width="760" /></a></p>
 
-<h2 align="center">🐍 기여 스네이크</h2>
+<p align="center"><img src="assets/heads/head-1-ko.svg" alt="" height="44" /></p>
 
 <p align="center">
 <picture>
@@ -52,7 +45,7 @@
 </picture>
 </p>
 
-<h2 align="center">🚀 진행 중인 프로젝트</h2>
+<p align="center"><img src="assets/heads/head-2-ko.svg" alt="" height="44" /></p>
 
 <p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-ko.svg" alt="TTML 修改" width="760" /></a></p>
 
@@ -65,9 +58,9 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><nobr>TTML 修改</nobr></a></strong><br /><br />TTML 동기화 가사를 온라인으로 처리：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">바로 열기</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide"><nobr>洛手助手</nobr></a></strong><br /><br />뤄서우 도우미 ZJBENJAMIN 위챗 미니프로그램</td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><nobr>Harmonia Studio</nobr></a></strong><br /><br />음악 제작 도구</td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/projects/ttml-mini-ko.svg" alt="TTML" width="372" /></a><br /><a href="https://zjbenjamin.github.io/ttml-xiu-gai/"><img src="assets/projects/open-ko.svg" alt="" height="30" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/projects/edgeone.svg" alt="EdgeOne" height="30" /></a></td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="assets/projects/rorkingdom-ko.svg" alt="" width="372" /></a></td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="assets/projects/harmonia-ko.svg" alt="" width="372" /></a></td>
 </tr>
 <tr>
 <td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%EC%8A%A4%ED%83%80" alt="스타" height="24" /></a></td>
@@ -76,7 +69,7 @@
 </tr>
 </table>
 
-<h2 align="center">🌐 링크</h2>
+<p align="center"><img src="assets/heads/head-3-ko.svg" alt="" height="44" /></p>
 
 <p align="center">
   <a href="https://weibo.com/u/3649199135"><img src="assets/social/weibo.svg" alt="微博" height="28" width="70" /></a>
@@ -86,11 +79,10 @@
   <a href="mailto:rockdev2003@gmail.com"><img src="assets/social/email.svg" alt="Email" height="28" width="79" /></a>
 </p>
 
-<p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%EC%A1%B0%ED%9A%8C%EC%88%98%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="조회수" height="28" /></p>
 
-<h2 align="center">💚 후원</h2>
+<p align="center"><img src="assets/heads/head-4-ko.svg" alt="" height="44" /></p>
 
 <p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
@@ -100,6 +92,6 @@
 0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A
 ```
 
-<p align="center">WizardingWorld</p>
+<p align="center"><img src="assets/footer/wizarding.svg" alt="WizardingWorld" height="32" /></p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="푸터 웨이브" width="100%" /></a>

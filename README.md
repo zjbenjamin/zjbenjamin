@@ -14,14 +14,7 @@
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%20ROCK;%E5%81%9A%E7%82%B9%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%B7%A5%E5%85%B7;TTML%20%E4%BF%AE%E6%94%B9%20%C2%B7%20%E5%B0%8F%E5%91%A8%E7%94%B5%E5%8F%B0" alt="打字动画" /></a>
 </p>
 
-<h2 align="center">👋 你好，我是 ROCK（小周）</h2>
-
-<p align="center">
-🔧 做点好玩的工具：TTML 同步歌词处理、免费模型接线、歌词直嵌歌曲<br />
-🎙️ 网易云播客「小周电台」<br />
-🏀 浙BA超话主持人<br />
-📍 浙江
-</p>
+<p align="center"><img src="assets/intro/intro-zh.svg" alt="ROCK" width="760" /></p>
 
 <p align="center">
   <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />
@@ -34,7 +27,7 @@
 
 <p align="center"><img src="assets/divider.svg" alt="" width="760" /></p>
 
-<h2 align="center">📊 GitHub 数据</h2>
+<p align="center"><img src="assets/heads/head-0-zh.svg" alt="" height="44" /></p>
 
 <p align="center"><img src="assets/status-zh.svg" alt="status" height="26" /></p>
 
@@ -42,7 +35,7 @@
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=zjbenjamin&locale=cn&theme=github_dark&layout=compact" alt="常用语言" width="760" /></a></p>
 <p align="center"><a href="https://github.com/zjbenjamin"><img src="https://streak-stats.demolab.com/?user=zjbenjamin&theme=github-dark&hide_border=true&locale=zh_Hans" alt="连续贡献" width="760" /></a></p>
 
-<h2 align="center">🐍 贡献小蛇</h2>
+<p align="center"><img src="assets/heads/head-1-zh.svg" alt="" height="44" /></p>
 
 <p align="center">
 <picture>
@@ -52,7 +45,7 @@
 </picture>
 </p>
 
-<h2 align="center">🚀 在做的项目</h2>
+<p align="center"><img src="assets/heads/head-2-zh.svg" alt="" height="44" /></p>
 
 <p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-zh.svg" alt="TTML 修改" width="760" /></a></p>
 
@@ -65,9 +58,9 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><nobr>TTML 修改</nobr></a></strong><br /><br />在线处理 TTML 同步歌词：<a href="https://zjbenjamin.github.io/ttml-xiu-gai/">直接打开</a> · <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/">EdgeOne</a></td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/rorkingdom-guide"><nobr>洛手助手</nobr></a></strong><br /><br />洛手助手 ZJBENJAMIN 微信小程序</td>
-<td width="33.33%" align="center" valign="top"><strong><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><nobr>Harmonia Studio</nobr></a></strong><br /><br />音乐创作工具</td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/projects/ttml-mini-zh.svg" alt="TTML" width="372" /></a><br /><a href="https://zjbenjamin.github.io/ttml-xiu-gai/"><img src="assets/projects/open-zh.svg" alt="" height="30" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/projects/edgeone.svg" alt="EdgeOne" height="30" /></a></td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="assets/projects/rorkingdom-zh.svg" alt="" width="372" /></a></td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="assets/projects/harmonia-zh.svg" alt="" width="372" /></a></td>
 </tr>
 <tr>
 <td width="33.33%" align="center" valign="middle"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%E6%98%9F%E6%A0%87" alt="星标" height="24" /></a></td>
@@ -76,7 +69,7 @@
 </tr>
 </table>
 
-<h2 align="center">🌐 找到我</h2>
+<p align="center"><img src="assets/heads/head-3-zh.svg" alt="" height="44" /></p>
 
 <p align="center">
   <a href="https://weibo.com/u/3649199135"><img src="assets/social/weibo.svg" alt="微博" height="28" width="70" /></a>
@@ -86,10 +79,9 @@
   <a href="mailto:rockdev2003@gmail.com"><img src="assets/social/email.svg" alt="Email" height="28" width="79" /></a>
 </p>
 
-<p align="center"><a href="mailto:rockdev2003@gmail.com">rockdev2003@gmail.com</a></p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%E8%AE%BF%E9%97%AE%E9%87%8F%20%20%20%20%20%20&color=58A6FF&style=flat-square" alt="访问量" height="28" /></p>
-<h2 align="center">💚 捐赠</h2>
+<p align="center"><img src="assets/heads/head-4-zh.svg" alt="" height="44" /></p>
 
 <p align="center"><img src="assets/donate-wechat-qr.png" alt="ROCK 的赞赏码" width="150" /> <img src="assets/donate-alipay-qr.png" alt="支付宝收款码" width="150" /></p>
 
@@ -99,6 +91,6 @@
 0x77F6cE367E4AbC36D7a250495a3EFcc3B1892D6A
 ```
 
-<p align="center">WizardingWorld</p>
+<p align="center"><img src="assets/footer/wizarding.svg" alt="WizardingWorld" height="32" /></p>
 
 <a href="https://github.com/zjbenjamin"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&animation=fadeIn" alt="页脚波浪" width="100%" /></a>
