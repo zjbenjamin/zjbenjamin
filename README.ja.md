@@ -14,7 +14,7 @@
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81ROCK%E3%81%A7%E3%81%99;%E6%A5%BD%E3%81%97%E3%81%84%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99;TTML%E4%BF%AE%E6%AD%A3%20%C2%B7%20%E5%B0%8F%E5%91%A8%E3%83%A9%E3%82%B8%E3%82%AA" alt="タイピングアニメーション" /></a>
 </p>
 
-<p align="center"><img src="assets/intro/intro-ja-v4.svg" alt="ROCK" width="760" /></p>
+<p align="center"><img src="assets/intro/intro-ja-v5.svg" alt="ROCK" width="760" /></p>
 
 <p align="center">
   <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />
