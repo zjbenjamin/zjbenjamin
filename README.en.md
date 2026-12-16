@@ -14,7 +14,7 @@
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=Hi%2C%20I%27m%20ROCK;Building%20fun%20tools;TTML%20Editor%20%C2%B7%20Xiaozhou%20Radio" alt="Typing SVG" /></a>
 </p>
 
-<p align="center"><img src="assets/intro/intro-en.svg" alt="ROCK" width="760" /></p>
+<p align="center"><img src="assets/intro/intro-en.svg?v=2" alt="ROCK" width="760" /></p>
 
 <p align="center">
   <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />

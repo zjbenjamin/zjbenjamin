@@ -14,7 +14,7 @@
   <a href="https://github.com/zjbenjamin"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=720&center=true&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%20ROCK;%E5%81%9A%E7%82%B9%E5%A5%BD%E7%8E%A9%E7%9A%84%E5%B7%A5%E5%85%B7;TTML%20%E4%BF%AE%E6%94%B9%20%C2%B7%20%E5%B0%8F%E5%91%A8%E7%94%B5%E5%8F%B0" alt="打字动画" /></a>
 </p>
 
-<p align="center"><img src="assets/intro/intro-zh.svg" alt="ROCK" width="760" /></p>
+<p align="center"><img src="assets/intro/intro-zh.svg?v=2" alt="ROCK" width="760" /></p>
 
 <p align="center">
   <img src="assets/badges/ttml.svg" alt="TTML" height="26" width="68" />
