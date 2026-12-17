@@ -47,7 +47,9 @@
 
 <p align="center"><img src="assets/heads/head-2-zh.svg" alt="" height="44" /></p>
 
-<p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-zh.svg" alt="TTML 修改" width="760" /></a></p>
+<p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-zh-v2.svg" alt="TTML 修改" width="760" /></a></p>
+
+<p align="center"><a href="https://github.com/zjbenjamin/ttml-lyrics"><img src="assets/projects/lyrics-repo-zh.svg" alt="歌词仓库" height="30" /></a></p>
 
 <table align="center" width="100%">
 <tr>
@@ -58,7 +60,7 @@
 
 <table align="center" width="100%">
 <tr>
-<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/projects/ttml-mini-zh.svg" alt="TTML" width="372" /></a><br /><a href="https://zjbenjamin.github.io/ttml-xiu-gai/"><img src="assets/projects/open-zh.svg" alt="" height="30" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/projects/edgeone.svg" alt="EdgeOne" height="30" /></a></td>
+<td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/projects/ttml-mini-zh-v2.svg" alt="TTML" width="372" /></a><br /><a href="https://zjbenjamin.github.io/ttml-xiu-gai/"><img src="assets/projects/open-zh.svg" alt="" height="30" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/projects/edgeone.svg" alt="EdgeOne" height="30" /></a></td>
 <td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/rorkingdom-guide"><img src="assets/projects/rorkingdom-zh.svg" alt="" width="372" /></a></td>
 <td width="33.33%" align="center" valign="top"><a href="https://github.com/zjbenjamin/Harmonia-Studio-X"><img src="assets/projects/harmonia-zh.svg" alt="" width="372" /></a></td>
 </tr>
