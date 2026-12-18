@@ -32,7 +32,7 @@
 
 <p align="center"><img src="assets/heads/head-2-ja-v4.svg" alt="" height="38" /></p>
 
-<p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-ja-v6.svg" alt="TTML 修改" width="760" /></a></p>
+<p align="center"><a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="assets/cards/ttml-ja-v7.svg" alt="TTML 修改" width="760" /></a></p>
 
 <p align="center"><a href="https://zjbenjamin.github.io/ttml-xiu-gai/"><img src="assets/projects/open-ja-v4.svg" alt="開く" height="28" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/projects/edgeone-v4.svg" alt="EdgeOne" height="28" /></a> <a href="https://github.com/zjbenjamin/ttml-lyrics"><img src="assets/projects/lyrics-repo-ja-v4.svg" alt="歌詞リポジトリ" height="28" /></a> <a href="https://github.com/zjbenjamin/ttml-xiu-gai"><img src="https://img.shields.io/github/stars/zjbenjamin/ttml-xiu-gai?style=social&label=%E3%82%B9%E3%82%BF%E3%83%BC" alt="Stars" /></a></p>
 
