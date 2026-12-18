@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="54" viewBox="0 0 760 54"><style>
+text{font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes sweep{0%{transform:translateX(-260px)}55%,100%{transform:translateX(760px)}}
+.sweep{animation:sweep 4.6s ease-in-out infinite}
+@keyframes bar{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.bar{transform-origin:center;transform-box:fill-box;animation:bar 1.6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="760" height="54" rx="27" fill="#121a36"/><text x="380" y="35" font-size="21" fill="#a8b2d1" text-anchor="middle" class="mono">// Спасибо, что заглянули</text><rect x="1" y="1" width="758" height="52" rx="26" fill="none" stroke="#aab8ff66" stroke-width="1.6"/></svg>
