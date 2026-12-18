@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="58" viewBox="0 0 760 58"><style>
+text{font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes sweep{0%{transform:translateX(-260px)}55%,100%{transform:translateX(760px)}}
+.sweep{animation:sweep 4.6s ease-in-out infinite}
+@keyframes bar{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.bar{transform-origin:center;transform-box:fill-box;animation:bar 1.6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.floaty{animation:floaty 5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.pulse{animation:pulse 2.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="2" y="8" width="756" height="42" rx="21" fill="#121a36"/><circle cx="34" cy="29" r="7" fill="#ffb454" class="pulse"/>
+<text x="56" y="38" font-size="24" font-weight="700" fill="#f2f4ff">후원</text>
+<line x1="134" y1="29" x2="724" y2="29" stroke="#ffffff26" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/></svg>
