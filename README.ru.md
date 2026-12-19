@@ -46,6 +46,7 @@
   <a href="https://weibo.com/u/3649199135"><img src="assets/clean/social-weibo-v12.svg" alt="微博" height="28" /></a>
   <a href="https://163cn.tv/bmP5ABNm"><img src="assets/clean/social-netease-v12.svg" alt="网易云音乐" height="28" /></a>
   <a href="https://v.douyin.com/sky3pD3m8B4/"><img src="assets/clean/social-douyin-v12.svg" alt="抖音" height="28" /></a>
+  <a href="https://xhslink.com/o/7eIj4b3WI5k"><img src="assets/clean/social-xiaohongshu-v12.svg" alt="小红书" height="28" /></a>
   <a href="https://x.com/TheRock_Dev"><img src="assets/clean/social-x-v12.svg" alt="X" height="28" /></a>
   <a href="https://t.me/ttmlxiugai"><img src="assets/clean/social-telegram-v12.svg" alt="Telegram" height="28" /></a>
   <a href="mailto:rockdev2003@gmail.com"><img src="assets/clean/social-email-v12.svg" alt="Email" height="28" /></a>
