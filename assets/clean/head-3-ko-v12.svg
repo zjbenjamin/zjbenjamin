@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="후원"><style>text{font-family:-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans CJK JP','Noto Sans CJK KR',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.eq{transform-origin:center;transform-box:fill-box;animation:eq 1.6s ease-in-out infinite}
+@keyframes prog{0%{transform:scaleX(.08)}55%{transform:scaleX(.72)}100%{transform:scaleX(.08)}}
+.prog{transform-origin:left;transform-box:fill-box;animation:prog 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.45}50%{opacity:1}}
+.fade{animation:fade 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="76" fill="none"/>
+<rect x="4" y="22" width="5" height="34" rx="2.5" fill="#FA2D48"/>
+<text x="28" y="52" font-size="34" font-weight="650" fill="#F5F5F7">후원</text>
+<line x1="120" y1="40" x2="1130" y2="40" stroke="#26262E" stroke-width="1.5"/>
+<text x="1196" y="50" font-size="22" class="mono" fill="#63636B" text-anchor="end">04</text></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="168" viewBox="0 0 588 168" role="img" aria-label="洛手助手"><style>text{font-family:-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans CJK JP','Noto Sans CJK KR',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.eq{transform-origin:center;transform-box:fill-box;animation:eq 1.6s ease-in-out infinite}
+@keyframes prog{0%{transform:scaleX(.08)}55%{transform:scaleX(.72)}100%{transform:scaleX(.08)}}
+.prog{transform-origin:left;transform-box:fill-box;animation:prog 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.45}50%{opacity:1}}
+.fade{animation:fade 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="588" height="168" rx="22" fill="#131318"/><rect x="1" y="1" width="586" height="166" rx="21" fill="none" stroke="#26262E" stroke-width="1.5"/>
+<circle cx="48" cy="52" r="6" fill="#FA2D48"/>
+<text x="72" y="64" font-size="34" font-weight="650" fill="#F5F5F7">洛手助手</text>
+<text x="40" y="108" font-size="24" fill="#98989F">洛克王國相關小工具</text>
+<text x="40" y="140" font-size="22" fill="#63636B">GitHub 開源項目</text>
+<text x="548" y="62" font-size="28" fill="#63636B" text-anchor="end">›</text></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="実績バッジ"><style>text{font-family:-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans CJK JP','Noto Sans CJK KR',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.eq{transform-origin:center;transform-box:fill-box;animation:eq 1.6s ease-in-out infinite}
+@keyframes prog{0%{transform:scaleX(.08)}55%{transform:scaleX(.72)}100%{transform:scaleX(.08)}}
+.prog{transform-origin:left;transform-box:fill-box;animation:prog 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.45}50%{opacity:1}}
+.fade{animation:fade 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="90" rx="20" fill="#131318"/><rect x="1" y="1" width="1198" height="88" rx="19" fill="none" stroke="#26262E" stroke-width="1.5"/>
+<text x="40" y="55" font-size="25" fill="#98989F">実績バッジ</text><circle cx="360" cy="45" r="5" fill="#FA2D48"/><text x="378" y="54" font-size="26" font-weight="600" fill="#F5F5F7">Pull Shark</text><circle cx="571" cy="45" r="5" fill="#FA2D48"/><text x="589" y="54" font-size="26" font-weight="600" fill="#F5F5F7">Quickdraw</text><circle cx="788" cy="45" r="5" fill="#FA2D48"/><text x="806" y="54" font-size="26" font-weight="600" fill="#F5F5F7">YOLO</text>
+<text x="1160" y="56" font-size="28" fill="#63636B" text-anchor="end">›</text></svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="谢谢路过，常来看看"><style>text{font-family:-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans CJK JP','Noto Sans CJK KR',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.eq{transform-origin:center;transform-box:fill-box;animation:eq 1.6s ease-in-out infinite}
+@keyframes prog{0%{transform:scaleX(.08)}55%{transform:scaleX(.72)}100%{transform:scaleX(.08)}}
+.prog{transform-origin:left;transform-box:fill-box;animation:prog 7s ease-in-out infinite}
+@keyframes fade{0%,100%{opacity:.45}50%{opacity:1}}
+.fade{animation:fade 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><line x1="0" y1="10" x2="1200" y2="10" stroke="#26262E" stroke-width="1.5"/>
+<text x="600" y="52" font-size="23" fill="#63636B" text-anchor="middle">谢谢路过，常来看看</text></svg>
