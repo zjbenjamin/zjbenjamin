@@ -1,4 +1,4 @@
-<p align="center"><a href="https://music.163.com/song?id=496869422"><img src="assets/clean/hero-ja-v14.svg" alt="ROCK" width="100%" /></a></p>
+<p align="center"><a href="https://music.163.com/song?id=496869422"><img src="assets/clean/hero-ja-v16.svg" alt="ROCK" width="100%" /></a></p>
 
 <p align="center"><a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="assets/clean/lang-zh-v12.svg" alt="中文" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-TW.md"><img src="assets/clean/lang-zh-tw-v12.svg" alt="繁體中文" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="assets/clean/lang-ja-v12.svg" alt="日本語" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="assets/clean/lang-ko-v12.svg" alt="한국어" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="assets/clean/lang-ru-v12.svg" alt="Русский" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="assets/clean/lang-en-v12.svg" alt="English" height="28" /></a></p>
 
@@ -10,7 +10,7 @@
 
 ```js
 const rock = {
-  location: "Zhejiang · Zhuji",
+  location: "Zhejiang",
   stack: ["JavaScript", "Kotlin", "Python"],
   building: "TTML Editor",
   openSource: true,
