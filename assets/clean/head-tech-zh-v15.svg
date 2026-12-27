@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="76" viewBox="0 0 1200 76" role="img" aria-label="技术栈"><style>text{font-family:-apple-system,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans CJK JP','Noto Sans CJK KR',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@keyframes fade{0%,100%{opacity:.45}50%{opacity:1}}
+.fade{animation:fade 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect width="1200" height="76" fill="none"/>
+<rect x="4" y="22" width="5" height="34" rx="2.5" fill="#FA2D48"/>
+<text x="28" y="52" font-size="34" font-weight="650" fill="#F5F5F7">技术栈</text>
+<line x1="150" y1="40" x2="1130" y2="40" stroke="#26262E" stroke-width="1.5"/>
+<text x="1196" y="50" font-size="24" class="mono fade" fill="#FA2D48" text-anchor="end">&lt;/&gt;</text></svg>

@@ -4,11 +4,27 @@
 
 <p align="center"><a href="https://github.com/zjbenjamin?tab=achievements"><img src="assets/clean/ach-ko-v12.svg" alt="업적 배지" width="760" /></a></p>
 
+<p align="center"><img src="assets/clean/head-tech-ko-v15.svg" alt="기술 스택" width="760" /></p>
+
+<p align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white&labelColor=1c1c22" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white&labelColor=1c1c22" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black&labelColor=1c1c22" alt="JavaScript" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white&labelColor=1c1c22" alt="Kotlin" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white&labelColor=1c1c22" alt="Python" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white&labelColor=1c1c22" alt="Git" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white&labelColor=1c1c22" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white&labelColor=1c1c22" alt="Netlify" /></p>
+
+```js
+const rock = {
+  location: "Zhejiang · Zhuji",
+  stack: ["JavaScript", "Kotlin", "Python"],
+  building: "TTML Editor",
+  openSource: true,
+};
+// 도구 만들고, 가사 쓰고, 농구 이야기
+```
+
 <p align="center"><img src="assets/clean/head-0-ko-v12.svg" alt="프로젝트" width="760" /></p>
 
 <p align="center"><a href="https://github.com/rock-ttml/ttml-editor"><img src="assets/clean/ttml-ko-v14.svg" alt="TTML 修改" width="760" /></a></p>
 
 <p align="center"><a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/clean/open-ko-v12.svg" alt="열기" height="28" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/clean/edgeone-v12.svg" alt="EdgeOne" height="28" /></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/clean/lyrics-ko-v12.svg" alt="가사 저장소" height="28" /></a> <a href="https://github.com/rock-ttml/ttml-editor"><img src="https://img.shields.io/github/stars/rock-ttml/ttml-editor?style=flat&color=fa2d48&labelColor=1c1c22&label=%EC%8A%A4%ED%83%80" alt="Stars" /></a></p>
+
+<p align="center"><a href="https://github.com/rock-ttml/ttml-editor"><img src="https://img.shields.io/github/license/rock-ttml/ttml-editor?style=flat&color=fa2d48&labelColor=1c1c22" alt="License" /></a> <a href="https://github.com/rock-ttml/ttml-editor/commits"><img src="https://img.shields.io/github/last-commit/rock-ttml/ttml-editor?style=flat&color=fa2d48&labelColor=1c1c22" alt="Last commit" /></a> <a href="https://github.com/rock-ttml/ttml-editor"><img src="https://img.shields.io/github/repo-size/rock-ttml/ttml-editor?style=flat&color=fa2d48&labelColor=1c1c22" alt="Repo size" /></a></p>
 
 <table align="center" width="100%">
 <tr>
@@ -53,7 +69,7 @@
   <a href="mailto:rockdev2003@gmail.com"><img src="assets/clean/social-email-v12.svg" alt="Email" height="28" /></a>
 </p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%EC%A1%B0%ED%9A%8C%EC%88%98%20%20%20%20%20%20&color=fa2d48&style=flat" alt="Views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=zjbenjamin&label=%20%20%20%20%20%20%EC%A1%B0%ED%9A%8C%EC%88%98%20%20%20%20%20%20&color=fa2d48&style=flat" alt="Views" /> <a href="https://github.com/zjbenjamin?tab=followers"><img src="https://img.shields.io/github/followers/zjbenjamin?style=flat&color=fa2d48&labelColor=1c1c22" alt="Followers" /></a></p>
 
 <p align="center"><img src="assets/clean/head-3-ko-v12.svg" alt="후원" width="760" /></p>
 
