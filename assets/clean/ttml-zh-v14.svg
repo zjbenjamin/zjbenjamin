@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260">
+<defs><style>.s{animation:pulse 2.4s infinite}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style></defs>
+<rect width="920" height="260" rx="28" fill="#161618"/><rect x="1" y="1" width="918" height="258" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+<circle class="s" cx="92" cy="92" r="42" fill="#fa2c55"/><text x="76" y="108" font-family="MiSans,system-ui,sans-serif" font-size="40" fill="#fff">♪</text>
+<text x="164" y="96" font-family="MiSans,system-ui,sans-serif" font-size="40" font-weight="700" fill="#f5f5f7">TTML 修改</text>
+<rect x="742" y="58" width="118" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/><text x="801" y="85" text-anchor="middle" font-family="MiSans,system-ui,sans-serif" font-size="21" fill="#f5f5f7">v3.0.8</text>
+<text x="164" y="144" font-family="MiSans,system-ui,sans-serif" font-size="25" fill="#a1a1a6">逐字注音 · 整行翻译 · 歌词板预览</text>
+<g font-family="MiSans,system-ui,sans-serif" font-size="19" fill="#f5f5f7"><rect x="164" y="176" width="140" height="38" rx="19" fill="#ffffff" fill-opacity=".1"/><text x="234" y="201" text-anchor="middle">多语言注音</text><rect x="318" y="176" width="120" height="38" rx="19" fill="#ffffff" fill-opacity=".1"/><text x="378" y="201" text-anchor="middle">逐段对齐</text><rect x="452" y="176" width="120" height="38" rx="19" fill="#ffffff" fill-opacity=".1"/><text x="512" y="201" text-anchor="middle">一键贡献</text></g>
+<text x="862" y="140" font-family="MiSans,system-ui,sans-serif" font-size="44" fill="#fa2c55">›</text></svg>
