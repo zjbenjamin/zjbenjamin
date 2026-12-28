@@ -1,4 +1,4 @@
-<p align="center"><a href="https://music.163.com/song?id=496869422"><img src="assets/clean/hero-ru-v16.svg" alt="ROCK" width="100%" /></a></p>
+<p align="center"><a href="https://music.163.com/song?id=496869422"><img src="assets/clean/hero-ru-v16.svg" alt="ROCK" width="760" /></a></p>
 
 <p align="center"><a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-CN.md"><img src="assets/clean/lang-zh-v12.svg" alt="中文" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.zh-TW.md"><img src="assets/clean/lang-zh-tw-v12.svg" alt="繁體中文" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ja.md"><img src="assets/clean/lang-ja-v12.svg" alt="日本語" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ko.md"><img src="assets/clean/lang-ko-v12.svg" alt="한국어" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.ru.md"><img src="assets/clean/lang-ru-v12.svg" alt="Русский" height="28" /></a> <a href="https://github.com/zjbenjamin/zjbenjamin/blob/main/README.en.md"><img src="assets/clean/lang-en-v12.svg" alt="English" height="28" /></a></p>
 
@@ -20,7 +20,7 @@ const rock = {
 
 <p align="center"><img src="assets/clean/head-0-ru-v12.svg" alt="Проекты" width="760" /></p>
 
-<p align="center"><a href="https://github.com/rock-ttml/ttml-editor"><img src="assets/clean/ttml-ru-v14.svg" alt="TTML 修改" width="760" /></a></p>
+<p align="center"><a href="https://github.com/rock-ttml/ttml-editor"><img src="assets/clean/ttml-ru-v15.svg" alt="TTML 修改" width="760" /></a></p>
 
 <p align="center"><a href="https://rock-ttml.github.io/ttml-editor/"><img src="assets/clean/open-ru-v12.svg" alt="Открыть" height="28" /></a> <a href="https://developed-fuchsia-a8puvuns.edgeone.dev/"><img src="assets/clean/edgeone-v12.svg" alt="EdgeOne" height="28" /></a> <a href="https://github.com/rock-ttml/ttml-lyrics"><img src="assets/clean/lyrics-ru-v12.svg" alt="Тексты песен" height="28" /></a> <a href="https://github.com/rock-ttml/ttml-editor"><img src="https://img.shields.io/github/stars/rock-ttml/ttml-editor?style=flat&color=fa2d48&labelColor=1c1c22&label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B" alt="Stars" /></a></p>
 
